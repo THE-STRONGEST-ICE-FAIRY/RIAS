@@ -1,0 +1,3 @@
+Open php.ini used by XAMPP (e.g. C:\xampp\php\php.ini) and ensure the following extensions are enabled (remove the leading ; if present):
+extension=openssl
+extension=mbstring

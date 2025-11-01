@@ -1,0 +1,4 @@
+RewriteEngine On
+
+# Clean URL for login page
+RewriteRule ^login/?$ /RIAS/zbin/3%20-%20pages/1%20-%20login/1%20-%20login.html [L,QSA]
